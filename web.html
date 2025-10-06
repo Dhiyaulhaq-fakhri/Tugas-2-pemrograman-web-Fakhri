@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    :root {
+    --primary-color: #cc0000;
+    --secondary-color: #313131;
+    --bg: #313131;
+}
+
+body {
+    margin: 0;
+    padding: 15;
+}
+
+
+header {
+    font: bold 16px Times New Roman, serif;
+    background: linear-gradient(0deg, #cc0000, #750000 );
+    color: #ffffff;
+    padding: 10px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: var(--primary-color);
+}
+
+nav a {
+    font: normal 18px Arial, sans-serif;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline;
+}
+
+#Terbaru {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+#Terbaru p {
+    font: normal 16px Arial, sans-serif;
+    line-height: 1.6;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+}
+
+#Terbaru figcaption {
+    font: medium 12px Arial, sans-serif;
+}
+
+#Filosofi {
+    background-color: var(--bg);
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+#Filosofi p {
+    font: normal 16px Arial, sans-serif;
+    line-height: 1.6;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: justify;
+}
+
+#Filosofi figcaption {
+    font: medium 12px Arial, sans-serif;
+}
+
+#Gallery {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+#Gallery img {
+    width: 300px;
+    height: auto;
+    border: 2px solid white;
+}
+
+#Gallery h2 {
+    width: 100%;
+}
+
+#Kontak {
+    margin: 0;
+    background-color: #5f5f5f;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: white;
+}
+
+#Kontak h2 {
+    margin: 0;
+    margin-bottom: 15px;
+    padding: 5px;
+    border-bottom: #000000 2px solid;
+    width: 100%;
+}
+
+#Kontak p {
+    font: normal 16px Arial, sans-serif;
+    line-height: 1.6;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+#trademark {
+    text-align: center;
+    padding: 20px;
+}
+
+#Trademark picture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 100%;
+    height: auto;
+}
+
+#Trademark picture img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+</style>
+</head>
+<body>
+    <header>
+        <h1>KNOW MORE MITSUBISHI</h1>
+        <nav>
+            <a href="#Terbaru">Terbaru</a>
+            <a href="#Filosofi">Filosofi</a>
+            <a href="#Gallery">Gallery</a>
+            <a href="#Kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <section id="Terbaru">
+                <h2>Terbaru Dari Kami</h2>
+                    <picture>
+                        <source media="(max-width: 400px)" srcset="dst-tail.webp" loading="eager">
+                        <source media="(max-width: 600px)"srcset="dst-black.jpg" loading="eager">
+                        <img src="dst-wide.jpg" alt="destinator" loading="eager" width="600" height="400">
+                        <figcaption>Destinator unveil</figcaption>
+                    </picture>
+                <p>Desain dynamic shield khas kendaraan Mitsubishi Motors yang dipadukan dengan akrilik transparan pada grille
+                    memberikan tampilan elegan dan kokoh. Lampu Depan Berbentuk T-Shape Desain lampu. Desain dasbor berwarna hitam elegan dilengkapi dengan ambient 
+                    lights dengan 64 pilihan warna, menciptakan pengalaman berkendara yang lebih mewah dan menyenangkan, baik di siang hari maupun malam.FCM memberi
+                    peringatan audio dan visual jika mendeteksi risiko tabrakan di depan mobil, serta secara otomatis mengaktifkan rem untuk menghindari atau 
+                    mengurangi dampak tabrakan. Mesin 1.5 L dengan performa turbo memberikan sensasi berkendara yang dinamis dengan menghadirkan perpaduan sempurna
+                    antara performa tangguh dan efisiensi bahan bakar.
+                </p>
+            </section>
+
+            <section id="Filosofi">
+                <h2>Bagaimana kami berdiri</h2>
+                <img src="iwasaki yataro.jpg" alt="iwasaki yataro" loading="eager" width="300" height="300">
+                <figcaption>iwasaki yataro pendiri Mitsubishi</figcaption>
+                <p>Mitsubishi Motors Corporation (MMC) adalah produsen mobil Jepang yang didirikan pada tahun 1970 sebagai divisi otomotif dari Mitsubishi Heavy Industries. 
+                    Perusahaan ini berkantor pusat di Tokyo, Jepang, dan merupakan bagian dari Mitsubishi Group, sebuah konglomerat besar yang beroperasi di berbagai sektor industri.
+                    MMC dikenal dengan berbagai jenis kendaraan, termasuk mobil penumpang, SUV, truk ringan, dan kendaraan komersial. Salah satu model paling terkenal dari Mitsubishi adalah
+                    Mitsubishi Lancer Evolution (Evo), yang dikenal karena performa tinggi dan kemampuan off-roadnya. Selain itu, MMC juga memproduksi kendaraan ramah lingkungan seperti 
+                    Mitsubishi Outlander PHEV (Plug-in Hybrid Electric Vehicle) yang menggabungkan mesin bensin dengan motor listrik untuk mengurangi emisi karbon.
+                </p>
+            </section>
+        </article>
+        
+        <aside>
+            <section id="Gallery">
+                <h2>Gallery</h2>
+                
+                <figure>
+                    <img src="A6M3_Zero.jpg" alt="a6m zero" loading="lazy" width="300" height="200">
+                    <figcaption>A6M3 Zero</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="colt 1200.jpg" alt="colt 1200" loading="lazy" width="300" height="200">
+                    <figcaption>colt 1200</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="galant GTO.jpg" alt="Galant GTO" loading="lazy" width="300" height="200">
+                    <figcaption>Galant GTO</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="MIrage F1.jpg" alt="Mirage F1" loading="lazy" width="300" height="200">
+                    <figcaption>Mirage F1</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="Lancer 1600 GSR.jpg" alt="Lancer 1600 GSR" loading="lazy" width="300" height="200">
+                    <figcaption>Lancer 1600 GSR</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="Pajero.jpg" alt="Pajero" loading="lazy" width="300" height="200">
+                    <figcaption>Pajero</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="mitsubishi_gto_1998.jpg" alt="GTO" loading="lazy" width="300" height="200">
+                    <figcaption>GTO</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="Mitsubishi_Eclipse.jpg" alt="Eclipse" loading="lazy" width="300" height="200">
+                    <figcaption>Eclipse</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="Mitsubishi_Lancer_Evolution_X.jpg" alt="Lancer evo x" loading="lazy" width="300" height="200">
+                    <figcaption>Lancer evo x</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="i-miev.jpg" alt="I-MIEV" loading="lazy" width="300" height="200">
+                    <figcaption>I-MIEV</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="mogami class.jpg" alt="Mogami class" loading="lazy" width="300" height="200">
+                    <figcaption>Mogami class</figcaption>
+                </figure>
+
+            </section>
+
+            <section id="Kontak">
+                <h2>Kontak</h2>
+                <p>Jika Anda memiliki pertanyaan, saran, atau ingin menghubungi kami, silakan gunakan informasi kontak di bawah ini:</p>
+                <ul>
+                    <li>Fakhri : 081234568</li>
+                </ul>
+            </section>
+
+            <section id="Trademark">
+                <picture>
+                    <source media="(max-width:600px)" srcset="Mitsubishi_Motors_vertical.png" width="200" height="200">
+                    <img src="Mitsubishi_Motors_Horizontal.png" alt="Mitsubishi logo" width="720" height="200">
+                </picture>
+            </section>
+        </aside>
+    </main>
+</body>
+</html>
